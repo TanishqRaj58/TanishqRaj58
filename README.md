@@ -36,31 +36,52 @@
 
 ## Featured Projects
 
-### Coaching ERP: Multi-Tenant Institute SaaS Platform
+<table>
+<tr>
+<th width="50%">Coaching ERP</th>
+<th width="50%">FireSense</th>
+</tr>
+<tr>
+<td valign="top">
 
-A deployed SaaS ERP with institute-code login and dedicated Admin, Teacher and Student portals, digitizing operations.
+**Multi-Tenant Institute SaaS Platform**
 
-- **Fee engine:** ACID transactions, oldest-due-first auto-allocation, proportional refunds, PDF receipts and multi-channel fee reminders
-- **Security:** JWT in HttpOnly cookies, server-enforced tenant isolation, token revocation, rate limiting and Joi validation
-- **Academics:** multi-board workflows, timetable conflict checks, S3-compatible backups and CSV, XLSX and PDF exports
+A deployed SaaS ERP with institute-code login and dedicated Admin, Teacher and Student portals.
 
+- ACID-transactional fee engine with auto-allocation, refunds and PDF receipts
+- JWT in HttpOnly cookies, tenant isolation, rate limiting and Joi validation
+- Timetable conflict checks, database backups and CSV, XLSX and PDF exports
+
+</td>
+<td valign="top">
+
+**AI-Based Fire Prevention and Early Warning System**
+
+A multi-class fire-risk predictor for coal mines using 8 environmental sensor parameters.
+
+- Trained on 2023–2024 sensor logs, evaluated on unseen 2025 records
+- Random Forest with 93.48% accuracy and 0.91 macro F1
+- Streamlit and Plotly dashboard with risk-gauge alerts and analytics
+
+</td>
+</tr>
+<tr>
+<td align="center">
 <img src="https://skillicons.dev/icons?i=react,js,tailwind,nodejs,express,mongodb&theme=dark" height="34" alt="React, JavaScript, Tailwind CSS, Node.js, Express, MongoDB" />
-
-[**Live Demo**](https://coaching-erp-app.vercel.app) &nbsp;·&nbsp; [**Source Code**](https://github.com/TanishqRaj58/Coaching-ERP)
-
-<br />
-
-### FireSense: AI-Based Fire Prevention and Early Warning System
-
-A multi-class fire-risk prediction system for underground coal mines, using **8 environmental sensor parameters**: temperature, CH₄, CO, O₂, airflow, humidity, dust and pressure.
-
-- **Data pipeline:** trained on 2023–2024 sensor logs and evaluated on unseen 2025 records to prevent leakage
-- **Model:** class-balanced Random Forest with **93.48% accuracy and 0.91 macro F1**
-- **Dashboard:** Streamlit and Plotly, with sensor simulation sliders, risk-gauge alerts and historical analytics
-
+</td>
+<td align="center">
 <img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" height="34" alt="Python, Scikit-learn" />
-
-[**Source Code**](https://github.com/TanishqRaj58/FireSense)
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://coaching-erp-app.vercel.app"><b>Live Demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/TanishqRaj58/Coaching-ERP"><b>Source Code</b></a>
+</td>
+<td align="center">
+<a href="https://github.com/TanishqRaj58/FireSense"><b>Source Code</b></a>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -75,8 +96,9 @@ A multi-class fire-risk prediction system for underground coal mines, using **8 
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=TanishqRaj58&show_icons=true&theme=tokyonight&hide_border=true" alt="Tanishq's GitHub stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TanishqRaj58&layout=compact&theme=tokyonight&hide_border=true" alt="Tanishq's top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=TanishqRaj58&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Tanishq's GitHub stats" />
+
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TanishqRaj58&layout=compact&hide=jupyter%20notebook&theme=tokyonight&hide_border=true" alt="Tanishq's top languages" />
 
 </div>
 
