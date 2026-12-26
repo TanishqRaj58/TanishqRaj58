@@ -18,8 +18,6 @@
 
 ## Tech Stack
 
-## Toolbox
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=js,python,java,react,html,css,tailwind,nodejs,express,mongodb,sklearn,git,github,postman&theme=dark&perline=7" alt="JavaScript, Python, Java, React, HTML, CSS, Tailwind CSS, Node.js, Express, MongoDB, Scikit-learn, Git, GitHub, Postman" />
