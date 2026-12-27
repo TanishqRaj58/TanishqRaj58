@@ -111,3 +111,15 @@ A multi-class fire-risk predictor for coal mines using 8 environmental sensor pa
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TanishqRaj58)
 
 </div>
+
+
+<div align="center">
+
+<p><b><h3>Thanks for visiting. Now let's build something that survives real users.</h3></b></p>
+
+<img src="https://komarev.com/ghpvc/?username=TanishqRaj58&label=Profile%20Views&color=7AA2F7&style=for-the-badge&base=217" alt="Profile views" />
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:242938,100:7AA2F7&height=100&section=footer" width="100%" alt="" />
+
+</div>
