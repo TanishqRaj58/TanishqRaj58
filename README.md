@@ -90,7 +90,7 @@ A multi-class fire-risk predictor for coal mines using 8 environmental sensor pa
 
 ---
 
-## GitHub Stats
+<!-- ## GitHub Stats
 
 <div align="center">
 
@@ -98,7 +98,7 @@ A multi-class fire-risk predictor for coal mines using 8 environmental sensor pa
 
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TanishqRaj58&layout=compact&hide=jupyter%20notebook&theme=tokyonight&hide_border=true" alt="Tanishq's top languages" />
 
-</div>
+</div> -->
 
 ---
 
